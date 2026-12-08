@@ -1,4 +1,4 @@
-I used OpenAI ChatGPT (Codex) to help connect my two earlier projects, find and check sources, test the program and draft this post. I also used Purdue GenAI Studio (`gemma4:26b-a4b`) for filing interpretation and ChatGPT to format my pre-run judgments and document the completed test. The final decision is mine to review and defend. See the validation record for the precise authorship and AI-use limitations.
+I used OpenAI ChatGPT (Codex) to help connect my two earlier projects, find and check sources, test the program and draft this post. I also used Purdue GenAI Studio (`gemma4:26b-a4b`) for filing interpretation and ChatGPT for technical documentation, including recording my own pre-run answers in JSON, and documenting the completed test. The financial predictions and DEFER decision were my own. See the validation record for the specific AI uses.
 
 This is for education, not investment advice.
 
