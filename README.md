@@ -1,10 +1,10 @@
-I used OpenAI ChatGPT (Codex) to help retrieve sources, integrate and test my two prior projects, and draft the documentation. The analysis and the decision are mine.
+I used OpenAI ChatGPT (Codex) to help retrieve sources, integrate and test my two prior projects, and draft the documentation. I also used Purdue GenAI Studio (`gemma4:26b-a4b`) for filing interpretation and ChatGPT to format my pre-run judgments and document the completed test. The final decision is mine to review and defend. See the validation record for the precise authorship and AI-use limitations.
 
 This is for education, not investment advice.
 
 # Oracle and the ETF pilot | FIN 439 capstone
 
-**December 7 working build for Ethan’s review.** The committee oversees two paper portfolios for a college student or young adult with a flexible five-year goal. Continue tracking the existing ETF positions. Bring new technology risk to the committee because both sector monitors weakened. The current working decision is **DEFER** use of the integrated report pending the actual Purdue review, the new human-locked experiment and independent reproduction. No live capital is authorized.
+**December 7, 2026 research snapshot; evidence updated December 8.** The committee oversees two paper portfolios for a college student or young adult with a flexible five-year goal. Continue tracking the existing ETF positions. Bring new technology risk to the committee because both sector monitors weakened. The current working decision is **DEFER** use of the integrated report because the Purdue review found insufficient evidence of full pre-funding and independent reproduction remains outstanding. The precommitted experiment has now been executed and preserved. No live capital is authorized.
 
 ## Run locally
 
@@ -30,7 +30,7 @@ The first screen shows two committee questions, the three paper targets, issuer 
 
 ## Reproduce the visible output
 
-Using the same Python executable as above, run `python capstone.py` and `python -m unittest -v test_capstone`. On Windows substitute `.\.venv\Scripts\python.exe` for `python`. Compare against [the saved baseline](outputs/baseline.json) and [test log](outputs/test-results.txt). The published low case returns −$1.82 and −$2.28 per $10,000 through VOO for minimum volatility and maximum estimated Sharpe, respectively. Both sector monitors were down in both completed months. The working archive has no saved Purdue interaction; it should show DEFER. A later authenticated review changes evidence status. After the final review and lock, export and date a new baseline that matches the final memo.
+Using the same Python executable as above, run `python capstone.py` and `python -m unittest -v test_capstone`. On Windows substitute `.\.venv\Scripts\python.exe` for `python`. Compare against [the saved baseline](outputs/baseline.json) and [test log](outputs/test-results.txt). The published low case returns −$1.82 and −$2.28 per $10,000 through VOO for minimum volatility and maximum estimated Sharpe, respectively. Both sector monitors were down in both completed months. The [actual filing-review receipt](outputs/filing-review.json) records the manual Purdue Studio response after an HTTP 400 API failure. Its finding is `insufficient_evidence`; the system remains DEFER. Use the [reviewed baseline](outputs/reviewed-baseline.json) for comparison and the [locked result](outputs/locked-result.json) for the completed sensitivity. Independent cold-run evidence is still outstanding.
 
 ## Reuse and data flow
 
@@ -41,7 +41,7 @@ Using the same Python executable as above, run `python capstone.py` and `python 
 | Integration | capstone.py computes percentage change in Oracle value. Multiply by the SEC holding fraction and each candidate’s VOO weight to obtain portfolio stress. issuer_weight validates identity, units, filing availability and the reported percentage. sector_warning checks two separate benchmarks for broader weakness. Numeric estimates are isolated from any model prose. |
 | AI and interface | filing_review.py, **request_filing_review()**, interprets a qualitative cash-coverage claim. validate_response() checks evidence; review_status() verifies the saved response and drives the filing decision and eligibility for supervised use. app.py serves the local interface. The exact prompt, verbatim returned answer, model and independent check travel together in the downloaded receipt. |
 
-See [sources, tests, limitations and AI record](docs/validation-and-ai-use.md), [committee memo](docs/decision-memo.md), [launch draft](docs/launch-post.md), and [manifest in progress](docs/submission-manifest.md).
+See [sources, tests, limitations and AI record](docs/validation-and-ai-use.md), [committee memo](docs/decision-memo.md), [launch draft](docs/launch-post.md), and [submission manifest](docs/submission-manifest.md).
 
 ## Operate the Purdue component
 
@@ -66,7 +66,7 @@ After GitHub posting is authorized, capture the reviewed baseline and prepare yo
 | gross_margin_shift_pp | −0.5 | percentage points | −1 to +1 |
 | fy28_capex_pct | 0 | percent of baseline FY2028 capex | −10 to +10 |
 
-Freeze the app, data, filing receipt and prediction in GitHub. Verify the prediction file opens at that exact commit. Use a clean checkout of that commit. With AI off run `python locked_run.py FULL_PREDICTION_SHA`. The runner reads the committed prediction, runs both cases offline and writes outputs/locked-result.json once. Add it in a **later** commit and reconcile actual versus expected in the validation record. A local commit by itself does not demonstrate GitHub publication before the run.
+Freeze the app, data, filing receipt and prediction in GitHub. Verify the prediction file opens at that exact commit. Use a clean checkout of that commit. With AI off run `python -X utf8 locked_run.py FULL_PREDICTION_SHA`. The UTF-8 flag is needed on Windows to decode the committed review consistently. The runner reads the committed prediction, runs both cases offline and writes outputs/locked-result.json once. Add it in a **later** commit and reconcile actual versus expected in the validation record. A local commit by itself does not demonstrate GitHub publication before the run. The completed experiment used [prediction commit 4740a6a](https://github.com/edheeres05/FIN439_Capstone_Project/commit/4740a6ac30ca879c244adc748d4a7ed3d8f620f6). To replicate, use a separate checkout at that commit with dependencies installed and no existing `outputs/locked-result.json`; never overwrite the preserved result. The original run initially failed at the filing-receipt comparison on Windows; UTF-8 mode resolved it without changing any tracked code or inputs.
 
 ## Scope
 
