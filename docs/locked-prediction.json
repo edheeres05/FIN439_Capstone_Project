@@ -1,13 +1,13 @@
 {
-    "written_at":  "",
-    "input":  "",
-    "old":  null,
-    "new":  null,
-    "units":  "",
-    "fixed":  "",
-    "expected_corporate":  "",
-    "expected_portfolio":  "",
-    "expected_action":  "",
-    "expected_system":  "",
-    "reason":  ""
+    "written_at":  "2026-12-08T18:24:55.8955840-05:00",
+    "input":  "growth_shift_pp",
+    "old":  -1,
+    "new":  -2,
+    "units":  "percentage points",
+    "fixed":  "All other model inputs, portfolio constraints, source data and filing review remain unchanged.",
+    "expected_corporate":  "Oracle\u0027s valuation decreases.",
+    "expected_portfolio":  "The ETF portfolios will probably not change by significant margins because Oracle is a small percentage of the ETFs in the portfolio. ETF paper positions will change slightly.",
+    "expected_action":  "The committee recommendation remains unchanged.",
+    "expected_system":  "DEFER",
+    "reason":  "It would stay the same if it reallocated a proportionate amount to another ETF to compensate for the small change in Oracle\u0027s price."
 }
