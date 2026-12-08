@@ -1,0 +1,25 @@
+I used OpenAI ChatGPT (Codex) to help connect my two earlier projects, find and check sources, test the program and draft this post. The analysis and the decision are mine.
+
+This is for education, not investment advice.
+
+# Would an Oracle warning make me sell an ETF?
+
+If I owned Oracle stock and became worried about its spending, I would want to know how much was riding on the company. If I owned Oracle through a diversified ETF, I would ask one more question. How much of my money actually depends on Oracle? For a student investing toward a flexible five-year goal, the answer could be the difference between putting a company on a watchlist and making an unnecessary portfolio change.
+
+My first FIN 439 project valued Oracle during a period of heavy data-center investment. The second compared two paper portfolios built from six ETFs. The two projects left me with different decisions. I wanted to wait before buying Oracle directly, and I wanted to paper-trade the ETF strategies before committing real money. The capstone let me ask whether those decisions could coexist. I started with the fund the two portfolios shared, Vanguard’s S&P 500 ETF, or VOO.
+
+The minimum-volatility portfolio put 40 cents of each dollar in VOO. The portfolio with the highest estimated Sharpe ratio put 50 cents there. Oracle common stock accounted for about 0.36% of VOO’s underlying fund in its September holdings report. So in a $10,000 paper portfolio, the first strategy had about $14.39 in Oracle through VOO. The second had about $17.99. That dollar figure was more useful to me than just knowing both strategies held technology stocks.
+
+I then returned to my earlier Oracle model. What if annual revenue growth from fiscal 2028 through 2031 were one percentage point lower and gross margin were half a point lower? Under the assumptions I had used, the modeled value fell from $57.72 to $50.42 a share. Applying that percentage change as a hypothetical stock-price shock gives a loss of $1.82 on the first $10,000 portfolio and $2.28 on the second through VOO. Those estimates hold everything else still. Oracle debt in a bond fund, a supplier losing business or technology stocks falling together could create other losses.
+
+That is where my own rule comes in. A change in Oracle alone would not make me pull out of an ETF. If weakness spread across the technology sector, I would want to look more closely. The app makes that distinction visible. It tracks XLK, where large companies have more influence, and RSPT, which gives the sector’s companies equal weights when it rebalances. In October and November both measures fell. XLK lost 8.3% and 9.8% in the two months. RSPT lost 4.4% and 7.5%. Looking at both helps me ask whether weakness extends beyond the biggest holdings. They still cannot tell me that every technology stock declined.
+
+The working committee recommendation is to keep tracking both paper portfolios and review additional technology exposure before increasing it. The two-month rule is a proposal the committee can question. It can react late, and it could flag a decline just before a recovery. No backtest in this project demonstrates that following it earns a higher return. The rule earns its place by identifying a decision someone should revisit, with an observable condition for returning to ordinary review.
+
+A separate problem taught me why a correct calculation can still give the wrong impression. The Vanguard holdings were dated September 30, but the filing became public November 27. My earlier ETF project was frozen November 24. Putting the September weight on that November 24 screen would quietly give the committee information the filing had not yet provided. This system uses a December 7 decision date and checks the publication date before it uses the holding. I can also see what happens if the corporate model describes Oracle and the holdings record describes Microsoft. The ETF optimizer still finds portfolios that meet the mandate. The joined system withholds the estimate.
+
+I want the same discipline around AI. The filing-review feature asks whether Oracle’s financing disclosures establish that it has already collected enough unrestricted cash to cover remaining fiscal-year capital spending. Someone reading the filing has to distinguish an order from a cash receipt, and cash already received from future financing. The app checks the model’s cited evidence and leaves the decision with the analyst. In this working build the actual Purdue response and the independent review are still outstanding.
+
+For now, my proposed ask is narrow. Keep the pilot on paper and review broad technology risk. Defer committee adoption of the integrated system until the filing challenge, precommitted experiment and independent cold run support it. I would reconsider after the next dated holdings and sector update. The aim is to know when a company-level concern is large enough to matter to the person who actually owns the portfolio.
+
+[Committee memo](decision-memo.md) · [sources and validation](validation-and-ai-use.md)

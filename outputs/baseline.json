@@ -1,0 +1,95 @@
+{
+  "decision_date": "2026-12-07",
+  "live_allocation": 0,
+  "case_inputs": {
+    "growth_shift_pp": -1.0,
+    "gross_margin_shift_pp": -0.5,
+    "fy28_capex_pct": 0.0
+  },
+  "base_value_usd": 57.71730134085932,
+  "case_value_usd": 50.41645572399016,
+  "base_terminal_ev_pct": 95.77964014395889,
+  "funding_failure": null,
+  "scenario_return": -0.12649319090220068,
+  "portfolio_grid_feasible": 1082,
+  "book_status": "PILOT: paper trading only",
+  "holding_as_of": "2026-09-30",
+  "holding_filed": "2026-11-27",
+  "sector_months": [
+    "2026-10-31",
+    "2026-11-30"
+  ],
+  "sector_returns_pct": {
+    "XLK": [
+      -8.3,
+      -9.8
+    ],
+    "RSPT": [
+      -4.4,
+      -7.5
+    ]
+  },
+  "sector_review": true,
+  "filing_finding": "awaiting_filing_review",
+  "rows": [
+    {
+      "name": "Benchmark",
+      "weights": {
+        "VOO": 0.5,
+        "QQQ": 0.0,
+        "SOXX": 0.0,
+        "SCHD": 0.0,
+        "BIL": 0.1,
+        "BND": 0.4
+      },
+      "project2_verdict": "PASS",
+      "est_net": 0.06684599999999996,
+      "volatility": 0.09580154772289273,
+      "turnover": 0.0,
+      "oracle_through_voo": 0.0017993580210319126,
+      "impact_bps": -2.2760653765579573,
+      "impact_usd_per_10000": -2.2760653765579577
+    },
+    {
+      "name": "Minimum volatility",
+      "weights": {
+        "VOO": 0.4,
+        "QQQ": 0.0,
+        "SOXX": 0.0,
+        "SCHD": 0.0,
+        "BIL": 0.35,
+        "BND": 0.25
+      },
+      "project2_verdict": "PASS",
+      "est_net": 0.06283831500000003,
+      "volatility": 0.07352489299434925,
+      "turnover": 0.25,
+      "oracle_through_voo": 0.00143948641682553,
+      "impact_bps": -1.820852301246366,
+      "impact_usd_per_10000": -1.820852301246366
+    },
+    {
+      "name": "Maximum estimated Sharpe",
+      "weights": {
+        "VOO": 0.5,
+        "QQQ": 0.0,
+        "SOXX": 0.15,
+        "SCHD": 0.1,
+        "BIL": 0.1,
+        "BND": 0.15
+      },
+      "project2_verdict": "PASS",
+      "est_net": 0.12237353250000016,
+      "volatility": 0.14182158105808004,
+      "turnover": 0.25,
+      "oracle_through_voo": 0.0017993580210319126,
+      "impact_bps": -2.2760653765579573,
+      "impact_usd_per_10000": -2.2760653765579577
+    }
+  ],
+  "issues": [],
+  "oracle_in_voo": 0.003598716042063825,
+  "action": "Continue tracking existing paper positions. Review broad technology weakness before adding technology risk.",
+  "system_use": "DEFER committee use of the integrated report.",
+  "issuer_action": "Hold the issuer conclusion for filing review."
+}

@@ -1,0 +1,14 @@
+{
+  "type": "Deliberate cross-component test; not a trading scenario or locked experiment",
+  "changed_field": "issuer tag on the Vanguard holding record",
+  "original": "ORCL",
+  "injected": "MSFT",
+  "etf_engine": "PILOT: paper trading only",
+  "etf_feasible_count": 1082,
+  "integrated_action": "Hold any new integrated paper decision; reconcile the failed input or mandate.",
+  "system_use": "DEFER committee use of the integrated report.",
+  "reported_portfolio_stress_rows": 0,
+  "issues": [
+    "The holding does not match the declared fund, issuer, instrument or units."
+  ]
+}

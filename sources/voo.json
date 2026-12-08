@@ -1,0 +1,18 @@
+{
+  "fund": "VOO",
+  "series": "S000002839",
+  "share_class": "C000092055",
+  "issuer": "ORCL",
+  "isin": "US68389X1054",
+  "instrument": "common equity",
+  "as_of": "2026-09-30",
+  "filed": "2026-11-27",
+  "filing": "0000036405-26-000657",
+  "currency_unit": "USD thousands",
+  "position": 6233038,
+  "net_assets": 1732017177,
+  "form_reported_percent": 0.359856432896,
+  "exhibit_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000657/vg_500index.htm",
+  "form_url": "https://www.sec.gov/Archives/edgar/data/36405/000003640526000657/xslFormNPORT-P_X01/primary_doc.xml",
+  "index_url": "https://www.sec.gov/Archives/edgar/data/1671933/000003640526000657/0000036405-26-000657-index.htm"
+}

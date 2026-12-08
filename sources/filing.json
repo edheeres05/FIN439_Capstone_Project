@@ -1,0 +1,11 @@
+{
+  "issuer": "ORCL", "as_of": "2026-08-31", "filed": "2026-09-11",
+  "source": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+  "question": "Can the committee drop its Oracle downside review because Oracle has already collected unrestricted cash sufficient to pay all remaining fiscal 2027 capital expenditures?",
+  "cards": {
+    "RPO": "Note 1, Remaining Performance Obligations. Oracle reported $664 billion of remaining obligations at quarter end. Management expected to recognize approximately 13% as revenue in the following twelve months.",
+    "PREPAY": "Note 1, Significant Financing Components. Oracle received $11.4 billion of customer prepayments with a significant financing component during the first quarter of fiscal 2027.",
+    "CAPEX": "MD&A, Capital Expenditures. First-quarter capital spending was $28.5 billion. Management expected full-year fiscal 2027 spending to exceed fiscal 2026 as the company added data-center capacity.",
+    "LIQUIDITY": "MD&A, Liquidity and Capital Resources. Management expected its cash balances, operating cash generation and available financing arrangements together to cover obligations for at least twelve months."
+  }
+}
