@@ -1,6 +1,6 @@
 # Capstone submission manifest | evidence updated December 8, 2026
 
-GitHub repository: https://github.com/edheeres05/FIN439_Capstone_Project. Baseline, prediction and locked result have been pushed. Repository access for graders, video links, transcripts, independent cold run and Brightspace receipt still need confirmation. Reconcile the row labels against the assignment header before submission.
+GitHub repository: https://github.com/edheeres05/FIN439_Capstone_Project. Baseline, prediction and locked result have been pushed. Repository access for graders, video links, transcripts, independent-operator verification and Brightspace receipt still need confirmation. Reconcile the row labels against the assignment header before submission.
 
 | Evidence | Current location or outstanding item |
 |---|---|
@@ -9,7 +9,7 @@ GitHub repository: https://github.com/edheeres05/FIN439_Capstone_Project. Baseli
 | 3. Optional deployment | Omitted. Local Python web app. |
 | 4. Research evolution / Editions | Not required for capstone. The student retains both editions for personal use. |
 | 5. Decision memo | [Decision memo](decision-memo.md), updated for actual evidence; final student review pending. |
-| 6. Validation and named AI use | [Validation and AI-use record](validation-and-ai-use.md), including actual Purdue challenge and locked result. Independent cold run pending. |
+| 6. Validation and named AI use | [Validation and AI-use record](validation-and-ai-use.md), including actual Purdue challenge and locked result. Separate-machine cold run recorded (December 8, 19 minutes, Windows, Ethan operating Michael’s computer); independent operator not established. |
 | 7. Video 1 | Build with AI, maximum 6:00. Await actual YouTube link, title, duration and timestamps. |
 | 8. Transcript 1 | docs/transcript-video-1.txt, to be prepared from the actual recording. |
 | 9. Video 2 | Technical walkthrough, maximum 10:00. Await actual YouTube link, title, duration and timestamps. |
