@@ -67,4 +67,18 @@ Both candidates still pass the inherited constraints, sector review remains acti
 
 ## Independent cold run and final freeze
 
-The development machine launched the web server and received HTTP 200 for the dashboard, baseline recalculation and manual-review page. A missing credential produced a controlled error, and a local test response downloaded a structured receipt. The later actual Purdue API request failed with HTTP 400; the manual Purdue Studio response is recorded above. No successful authenticated API call is claimed. Visual browser rendering remains unverified on this machine because its Chromium executable is missing. Development tests belong to this capstone. Project 2’s family cold run belongs to the older project. Record the capstone reviewer, device/environment, date, elapsed time, commands followed, first failure if any, repair and rerun outcome. Check the resulting dollar amounts, sector flag and committee-use status. See README for the expected baseline. The genuine filing-review receipt and locked experiment now exist. Independent cold run remains pending; do not mark it complete until the actual record is received. The videos, transcripts and final freeze also remain pending.
+The development machine launched the web server and received HTTP 200 for the dashboard, baseline recalculation and manual-review page. A missing credential produced a controlled error, and a local test response downloaded a structured receipt. The later actual Purdue API request failed with HTTP 400; the manual Purdue Studio response is recorded above. No successful authenticated API call is claimed. Visual browser rendering remains unverified on this machine because its Chromium executable is missing. Development tests belong to this capstone. Project 2’s family cold run belongs to the older project. The genuine filing-review receipt and locked experiment now exist. The videos, transcripts and final freeze remain pending.
+
+### Separate-machine cold-run record — December 8, 2026
+
+| Field | Reported evidence |
+|---|---|
+| Operator and device | Ethan Heeres on his friend Michael’s Windows computer |
+| Elapsed time | Approximately 19 minutes including troubleshooting |
+| Setup | Fresh-download README setup; Python 3.12 prerequisite initially unavailable, `py` unrecognized, and the terminal initially in the wrong folder |
+| Setup failures | Python installation reported exit code 5 / `0x80070005` (access denied); virtual environment setup could not proceed before Python was installed |
+| Resolution | Python installed; correct project directory and environment setup used; no financial-model change was needed |
+| Result | Application launched and displayed expected results, as reported by Ethan. No numerical discrepancy reported. |
+| Evidence boundary | Student-reported separate-machine cold run; Ethan operated the computer. No independent operator or separate reviewer sign-off is claimed. |
+
+The setup failures show that the Python prerequisite and project-directory instructions matter for a clean Windows installation. The observed launch supports portability; it does not resolve the insufficient filing evidence or establish independent-operator reproduction. The system decision remains DEFER.
