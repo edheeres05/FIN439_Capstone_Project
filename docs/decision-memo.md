@@ -4,7 +4,7 @@ This is for education, not investment advice.
 
 # Committee memo | Oracle and the six-ETF paper pilot | December 7, 2026
 
-**Recommendation: DEFER integrated system use; continue paper monitoring.** Continue tracking both paper portfolios. Keep the existing ETF positions, put additional technology risk on the committee agenda and allocate zero live capital. **Defer the integrated system for committee decision use** because the completed Purdue review found insufficient evidence of full pre-funding and independent reproduction is still outstanding. The locked run is complete and supports the unchanged committee action. The current system can demonstrate the calculation.
+**Recommendation: DEFER integrated system use; continue paper monitoring.** Continue tracking both paper portfolios. Keep the existing ETF positions, put additional technology risk on the committee agenda and allocate zero live capital. **Defer the integrated system for committee decision use** because the completed Purdue review found insufficient evidence of full pre-funding and the separate-machine run was student-operated, not an independent operator check. The locked run is complete and supports the unchanged committee action. The current system can demonstrate the calculation.
 
 ## Why keep the ETFs?
 
@@ -32,4 +32,4 @@ The broader market evidence raises a different question. XLK returned −8.3% in
 
 **Decision-use boundary.** About 95.8% of base modeled enterprise value comes from terminal value. WACC is assumed and the equity bridge uses cover shares. The paired operating cases measure sensitivity. They establish neither current fair value nor an actual price response. Reconsider supervised integrated committee use only after independent reproduction and after the filing issue is resolved or appropriately limited. The completed filing review remains insufficient, even though the numerical locked experiment supports the paper-monitoring recommendation. Live capital requires a separate decision.
 
-Evidence and AI dispositions are in [the validation record](validation-and-ai-use.md). The [reviewed baseline](../outputs/reviewed-baseline.json) and [locked result](../outputs/locked-result.json) preserve the exact inputs and output. The decision snapshot is December 7; validation was updated December 8. Independent reproduction and final student review remain outstanding.
+Evidence and AI dispositions are in [the validation record](validation-and-ai-use.md). The [reviewed baseline](../outputs/reviewed-baseline.json) and [locked result](../outputs/locked-result.json) preserve the exact inputs and output. The decision snapshot is December 7; validation was updated December 8. A separate-machine Windows cold run on Michael’s computer succeeded in approximately 19 minutes on December 8 after Python setup troubleshooting. Ethan operated the computer; independent-operator reproduction and final student review are not yet documented.
