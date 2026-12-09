@@ -4,7 +4,7 @@ This is for education, not investment advice.
 
 # Oracle and the ETF pilot | FIN 439 capstone
 
-**December 7, 2026 research snapshot; evidence updated December 8.** The committee oversees two paper portfolios for a college student or young adult with a flexible five-year goal. Continue tracking the existing ETF positions. Bring new technology risk to the committee because both sector monitors weakened. The current working decision is **DEFER** use of the integrated report because the Purdue review found insufficient evidence of full pre-funding and independent reproduction remains outstanding. The precommitted experiment has now been executed and preserved. No live capital is authorized.
+**December 7, 2026 research snapshot; evidence updated December 8.** The committee oversees two paper portfolios for a college student or young adult with a flexible five-year goal. Continue tracking the existing ETF positions. Bring new technology risk to the committee because both sector monitors weakened. The current working decision is **DEFER** use of the integrated report because the Purdue review found insufficient evidence of full pre-funding and independent-operator reproduction has not been demonstrated. The precommitted experiment has now been executed and preserved. No live capital is authorized.
 
 ## Run locally
 
@@ -30,7 +30,7 @@ The first screen shows two committee questions, the three paper targets, issuer 
 
 ## Reproduce the visible output
 
-Using the same Python executable as above, run `python capstone.py` and `python -m unittest -v test_capstone`. On Windows substitute `.\.venv\Scripts\python.exe` for `python`. Compare against [the saved baseline](outputs/baseline.json) and [test log](outputs/test-results.txt). The published low case returns −$1.82 and −$2.28 per $10,000 through VOO for minimum volatility and maximum estimated Sharpe, respectively. Both sector monitors were down in both completed months. The [actual filing-review receipt](outputs/filing-review.json) records the manual Purdue Studio response after an HTTP 400 API failure. Its finding is `insufficient_evidence`; the system remains DEFER. Use the [reviewed baseline](outputs/reviewed-baseline.json) for comparison and the [locked result](outputs/locked-result.json) for the completed sensitivity. Independent cold-run evidence is still outstanding.
+Using the same Python executable as above, run `python capstone.py` and `python -m unittest -v test_capstone`. On Windows substitute `.\.venv\Scripts\python.exe` for `python`. Compare against [the saved baseline](outputs/baseline.json) and [test log](outputs/test-results.txt). The published low case returns −$1.82 and −$2.28 per $10,000 through VOO for minimum volatility and maximum estimated Sharpe, respectively. Both sector monitors were down in both completed months. The [actual filing-review receipt](outputs/filing-review.json) records the manual Purdue Studio response after an HTTP 400 API failure. Its finding is `insufficient_evidence`; the system remains DEFER. Use the [reviewed baseline](outputs/reviewed-baseline.json) for comparison and the [locked result](outputs/locked-result.json) for the completed sensitivity. A fresh Windows cold run on Michael’s computer on December 8 took about 19 minutes including Python installation troubleshooting. Ethan operated the computer and reported the expected application output. This establishes separate-machine reproducibility, not an independent operator test. See the validation record.
 
 ## Reuse and data flow
 
