@@ -22,6 +22,35 @@ class InterfaceTests(unittest.TestCase):
         for d in (filed, filed+timedelta(days=1)):
             self.assertAlmostEqual(issuer_weight(card, d.isoformat()), 0.003598716042063825)
 
+    def test_sector_snapshot_must_include_the_completed_month(self):
+        card = source_file("sector.json")
+        for captured, expected in [("2026-11-29", False), ("2026-11-30", True),
+                                   ("2026-12-01", True)]:
+            with self.subTest(captured=captured):
+                card["captured"] = captured
+                if expected:
+                    self.assertTrue(sector_warning(card, REVIEW_DATE))
+                else:
+                    with self.assertRaisesRegex(ValueError, "closed"):
+                        sector_warning(card, REVIEW_DATE)
+
+    def test_forward_fields_survive_recalculation_in_other_panels(self):
+        from app import dashboard
+        from capstone import BASE_INPUTS
+        page = dashboard(analyse(), BASE_INPUTS, {"fwd_buffer_pp": ["0.75"]})
+        # Both forms that edit other inputs carry the selected buffer as hidden state.
+        self.assertEqual(page.count('type="hidden" name="fwd_buffer_pp" value="0.75"'), 2)
+        self.assertIn('fwd_buffer_pp=0.75', page)
+
+    def test_cross_component_failure_withholds_forward_decision_on_dashboard(self):
+        from app import dashboard
+        from capstone import BASE_INPUTS
+        data = analyse(holding={**source_file("voo.json"), "issuer":"MSFT"})
+        page = dashboard(data, BASE_INPUTS)
+        self.assertIn("target comparison withheld", page)
+        self.assertNotIn("REVISE PAPER TARGETS", page)
+        self.assertNotIn("RETAIN FOR PAPER COMPARISON", page)
+
     def test_wrong_issuer_blocks_even_when_etfs_pass(self):
         card = source_file("voo.json")
         card["issuer"] = "MSFT"
@@ -90,6 +119,20 @@ class InterfaceTests(unittest.TestCase):
         record["messages"][0]["content"] += "modified"
         with self.assertRaisesRegex(ValueError, "different"):
             review_status(record)
+
+    def test_dashboard_exposes_only_an_accepted_receipt(self):
+        from app import dashboard
+        from capstone import BASE_INPUTS, saved_receipt
+        receipt = saved_receipt()
+        page = dashboard(analyse(receipt=receipt), BASE_INPUTS, receipt=receipt)
+        self.assertIn("Original Purdue response and reviewer check", page)
+        self.assertIn(receipt["model"], page)
+        for bad in ([], {**receipt, "independent_check": None}, {**receipt, "model": 42}):
+            data = analyse(receipt=bad)
+            self.assertEqual(data["filing_finding"], "unavailable")
+            self.assertTrue(data["issues"])
+            self.assertNotIn("Original Purdue response and reviewer check",
+                             dashboard(data, BASE_INPUTS, receipt=bad))
 
     def test_fabricated_quote_and_unsupported_funding_claim(self):
         parsed = json.loads(test_reply())

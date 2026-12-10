@@ -42,10 +42,13 @@ def issuer_weight(card, decision_date):
 def sector_warning(card, decision_date):
     if card["unit"] != "monthly total return percent, rounded to 0.1 percentage point":
         raise ValueError("Wrong sector return units.")
-    if date.fromisoformat(card["captured"]) > date.fromisoformat(decision_date):
+    captured = date.fromisoformat(card["captured"])
+    if captured > date.fromisoformat(decision_date):
         raise ValueError("The sector snapshot was not available on the decision date.")
     if card["months"] != ["2026-10-31", "2026-11-30"] or set(card["returns"]) != {"XLK", "RSPT"}:
         raise ValueError("Expected the two named sector proxies and completed months.")
+    if date.fromisoformat(card["months"][-1]) > captured:
+        raise ValueError("Sector returns were captured before the final month closed.")
     values = [v for pair in card["returns"].values() for v in pair]
     if any(len(pair) != 2 for pair in card["returns"].values()) or not all(
             isinstance(v, (int, float)) and math.isfinite(v) and v >= -100 for v in values):
@@ -111,7 +114,7 @@ def analyse(inputs=None, *, holding=None, sector=None, receipt=None, decision_da
     if issues or finding in ("awaiting_filing_review", "unavailable", "insufficient_evidence"):
         result["system_use"] = "DEFER committee use of the integrated report."
     else:
-        result["system_use"] = "DEFER final adoption pending the locked experiment and independent reproduction. The filing check clears the issuer note for supervised discussion."
+        result["system_use"] = "DEFER final adoption pending independent reproduction. The filing check clears the issuer note for supervised discussion."
     result["issuer_action"] = ("Release the downside case for supervised issuer review; the filing does not establish full pre-funding."
                                if finding == "coverage_not_established" else
                                "Hold the issuer conclusion for filing review.")

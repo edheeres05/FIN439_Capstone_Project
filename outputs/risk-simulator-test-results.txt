@@ -1,0 +1,24 @@
+test_ai_absence_and_validated_routing (test_capstone.InterfaceTests.test_ai_absence_and_validated_routing) ... ok
+test_bad_corporate_output_withholds_loss (test_capstone.InterfaceTests.test_bad_corporate_output_withholds_loss) ... ok
+test_benchmark_hand_calculation_and_mandate (test_capstone.InterfaceTests.test_benchmark_hand_calculation_and_mandate) ... ok
+test_fabricated_quote_and_unsupported_funding_claim (test_capstone.InterfaceTests.test_fabricated_quote_and_unsupported_funding_claim) ... ok
+test_known_at_boundary (test_capstone.InterfaceTests.test_known_at_boundary) ... ok
+test_mandate_stop_overrides_sector_monitor (test_capstone.InterfaceTests.test_mandate_stop_overrides_sector_monitor) ... ok
+test_requires_cash_and_spending_citations (test_capstone.InterfaceTests.test_requires_cash_and_spending_citations) ... ok
+test_same_filing_two_presentations (test_capstone.InterfaceTests.test_same_filing_two_presentations) ... ok
+test_sector_confirmation_and_scope (test_capstone.InterfaceTests.test_sector_confirmation_and_scope) ... ok
+test_two_month_rule_and_zero_boundary (test_capstone.InterfaceTests.test_two_month_rule_and_zero_boundary) ... ok
+test_wrong_issuer_blocks_even_when_etfs_pass (test_capstone.InterfaceTests.test_wrong_issuer_blocks_even_when_etfs_pass) ... ok
+test_default_known_answer (test_risk_simulator.RiskSimulatorTests.test_default_known_answer) ... ok
+test_invalid_inputs_and_failed_gate (test_risk_simulator.RiskSimulatorTests.test_invalid_inputs_and_failed_gate) ... ok
+test_render_and_scope (test_risk_simulator.RiskSimulatorTests.test_render_and_scope) ... ok
+test_scaling_and_original_unchanged (test_risk_simulator.RiskSimulatorTests.test_scaling_and_original_unchanged) ... ok
+test_threshold_boundary_and_clear_warning (test_risk_simulator.RiskSimulatorTests.test_threshold_boundary_and_clear_warning) ... ok
+test_zero_and_total_loss (test_risk_simulator.RiskSimulatorTests.test_zero_and_total_loss) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.162s
+
+OK
+HTTP smoke: default dashboard, custom account/threshold/shock, and invalid input rejection passed.
+Original locked evidence and existing finance engines unchanged.

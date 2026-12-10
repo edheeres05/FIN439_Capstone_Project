@@ -81,11 +81,11 @@ def validate_response(raw):
 
 
 def make_receipt(raw, model, route, reviewer_note, failure=""):
-    if route not in ("Purdue API", "Manual after API failure") or not model.strip():
+    if route not in ("Purdue API", "Manual after API failure") or not isinstance(model, str) or not model.strip():
         raise ValueError("Identify the route and the model shown by Purdue.")
-    if route == "Manual after API failure" and not failure.strip():
+    if route == "Manual after API failure" and (not isinstance(failure, str) or not failure.strip()):
         raise ValueError("Describe the actual API failure.")
-    if not reviewer_note.strip():
+    if not isinstance(reviewer_note, str) or not reviewer_note.strip():
         raise ValueError("Record your independent check and disposition.")
     parsed = validate_response(raw)
     return {"reviewed_at": datetime.now(timezone.utc).isoformat(), "route": route, "model": model,
@@ -96,6 +96,8 @@ def make_receipt(raw, model, route, reviewer_note, failure=""):
 def review_status(receipt):
     if receipt is None:
         return "awaiting_filing_review"
+    if not isinstance(receipt, dict):
+        raise ValueError("Expected a saved filing-review object.")
     if receipt.get("messages") != messages() or receipt.get("prompt_sha256") != prompt_digest():
         raise ValueError("The review refers to a different source packet or prompt.")
     verified = make_receipt(receipt["raw"], receipt["model"], receipt["route"],

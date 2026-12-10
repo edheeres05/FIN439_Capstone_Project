@@ -1,35 +1,26 @@
-I used OpenAI ChatGPT (Codex) to retrieve sources, adapt my prior code, test the app and draft this memo. I also used Purdue GenAI Studio (`gemma4:26b-a4b`) for filing interpretation and ChatGPT for technical documentation, including recording my own pre-run answers in JSON, and documenting the completed test. The financial predictions and DEFER decision were my own. See the validation record for the specific AI uses.
+I used OpenAI ChatGPT (Codex) to adapt and test my prior models, check calculations, and draft and edit the text. Purdue GenAI Studio (`gemma4:26b-a4b`) reviewed the financing claim. I own the analysis and the decision. The validation record explains the assistance with my pre-run answers.
 
-This is for education, not investment advice.
+This project is for education and is not investment advice.
 
-# Committee memo | Oracle and the six-ETF paper pilot | December 7, 2026
+# Committee memo | Oracle and the six-ETF paper pilot
 
-**Recommendation: DEFER integrated system use; continue paper monitoring.** Continue tracking both paper portfolios. Keep the existing ETF positions, put additional technology risk on the committee agenda and allocate zero live capital. **Defer the integrated system for committee decision use** because the completed Purdue review found insufficient evidence of full pre-funding and the separate-machine run was student-operated, not an independent operator check. The locked run is complete and supports the unchanged committee action. The current system can demonstrate the calculation.
+**Decision as of December 7, 2026.** Continue tracking the existing paper portfolios. Review any increase in technology exposure at the next committee meeting. Defer use of the integrated system for allocation decisions and authorize zero live capital. I would reconsider supervised use after a second operator reproduces the current build and the committee resolves the financing question or explicitly limits the system to measuring ETF exposure.
 
-## Why keep the ETFs?
+**Who this serves.** For a student with a flexible five-year goal and separate emergency savings, a change in Oracle alone would not make me exit a diversified ETF. The size of the actual holding determines how much a single-company concern can cost. Weakness across the sector would give me a reason to review the portfolio.
 
-The intended investor is a student or young adult with a flexible five-year goal and separate emergency reserves. A change in Oracle alone does not justify leaving a diversified ETF. Project 1’s operating downside moves modeled Oracle value from $57.72 to $50.42 a share. If the market moved by the same 12.65% and every other holding stayed flat, the Oracle common-stock position inside VOO would cost the minimum-volatility portfolio about **$1.82 per $10,000**. The maximum-estimated-Sharpe portfolio and the benchmark would each lose **$2.28** through that same channel.
+| Per $10,000 paper account | Minimum volatility | Maximum estimated Sharpe |
+|---|---:|---:|
+| Allocation to VOO | 40% | 50% |
+| Oracle common stock measured through VOO | $14.39 | $17.99 |
+| Loss if Oracle follows the modeled low case | $1.82 | $2.28 |
+| Loss in a separate broad ETF stress | $200 | $505 |
 
-| Paper portfolio | VOO weight | Oracle equity through VOO | Estimated annual net return | Annual volatility |
-|---|---:|---:|---:|---:|
-| Minimum volatility | 40% | 0.144% | 6.28% | 7.35% |
-| Maximum estimated Sharpe | 50% | 0.180% | 12.24% | 14.18% |
-| Benchmark | 50% | 0.180% | 6.68% | 9.58% |
+**How a company loss reaches the investor.** Oracle represented 0.35987% of VOO’s underlying fund in the September 30 schedule, published November 27. The low operating case cuts annual revenue growth by one percentage point and gross margin by half a point. It moves modeled equity value from $57.72 to $50.42 per share. Applying the 12.65% decline to $17.99 gives a $2.28 loss. Other holdings are fixed. Oracle debt, exposure through other funds and spillovers remain unmeasured. Terminal value accounts for about 95.8% of base enterprise value, so the result depends heavily on the 11.4% discount rate and 3% perpetual growth assumption.
 
-Both targets meet the 6% nominal net return floor, 15% volatility ceiling and 5% BIL minimum under the historical estimates. Both use the full 25% annual one-way turnover budget. The maximum-Sharpe portfolio also holds 15% SOXX. The dollar estimate covers one security within VOO. It excludes Oracle bonds, any other fund positions, and moves in other technology companies.
+**What changes the paper decision.** In the separate ETF stress, VOO falls 5%, QQQ 10%, SOXX 15% and SCHD 3%, while BIL and BND are flat. Only the higher-Sharpe target crosses an illustrative $500 loss threshold. The actual sector monitors also triggered review. In October and November, XLK returned −8.3% and −9.8%, and equal-weighted RSPT returned −4.4% and −7.5%. At the next completed month, review additions under the ordinary mandate if the two-month signal clears and the data and risk checks pass. The mandate requires at least 5% in BIL, caps estimated annual volatility at 15% and pauses new risk at a 15% drawdown.
 
-## Locked sensitivity | December 8
+**Would I change the weights?** For the next paper allocation, compare targets that clear 6% net plus a 0.25-point buffer under both forward scenarios. The original minimum-volatility target earns 6.21% in the adverse case. Moving five points from VOO to QQQ and five from BIL to BND raises that estimate to 6.30%, with volatility rising from 7.35% to 7.78%. The original maximum-Sharpe target already clears the hurdle at 10.01%. The bond return is an illustrative Treasury-rate proxy. This comparison uses historical covariance and the existing 25% one-way turnover ceiling.
 
-Reducing the growth adjustment from −1 to −2 percentage points lowered Oracle's downside value from $50.42 to $45.02 (10.70%). The minimum-volatility stress loss increased from $1.82 to $3.17 per $10,000, while the maximum-Sharpe and benchmark losses increased from $2.28 to $3.96. ETF weights, historical return and volatility estimates, turnover, and the 1,082 feasible grid allocations were unchanged. The original prediction of a small portfolio impact and unchanged DEFER decision was supported; the anticipated slight change in ETF positions was not. No reallocation is built into this stress calculation.
+**Why defer the system.** The Purdue review found insufficient evidence that Oracle’s $11.4 billion in quarterly customer prepayments remained unrestricted and covered all remaining FY2027 capital expenditures. If management’s FY2027 spending outlook held, remaining capex after the first quarter would exceed $27.164 billion. The prepayments alone could not cover that amount. Revisit when a filing identifies unrestricted funds available for the remaining spending. The December 8 locked change lowered the downside value to $45.02. I expected a small portfolio effect and slight changes to positions. Losses through VOO rose to $3.17 and $3.96, but the ETF weights stayed fixed because the issuer shock enters after optimization. A separate Windows launch succeeded with me operating the computer. Independent operation of this final build remains unverified.
 
-Purdue Studio's manual filing review, after the API returned HTTP 400, found insufficient evidence to conclude that Oracle had already collected unrestricted cash to cover all remaining FY2027 capex. The $11.4 billion first-quarter prepayments are not proof of full coverage. The issuer conclusion remains held for filing review. See [the review receipt](../outputs/filing-review.json) and [locked output](../outputs/locked-result.json).
-
-## What warrants action now?
-
-The broader market evidence raises a different question. XLK returned −8.3% in October and −9.8% in November. RSPT, which equal-weights large US technology stocks at rebalance, returned −4.4% and −7.5%. The proposed implementation of Ethan’s sector concern calls for review when both funds decline in both completed months. This is a governance rule proposed during development. Two negative sector proxies cannot establish that every company fell or that technology will keep falling.
-
-**Conditions and reversals.** Keep the ETF targets in the paper comparison. Review new technology exposure before authorizing an increase. At the next completed month, recalculate the two-month signal from updated, dated sector data. If the signal clears and the portfolio mandate and source checks pass, return additions to ordinary committee review. A 15% account drawdown, stale inputs, nonpositive trailing VOO signal or infeasibility stops new simulated risk. Reassess the Oracle downside when a new filing quantifies cash collections and capex on a comparable basis.
-
-**Decision-use boundary.** About 95.8% of base modeled enterprise value comes from terminal value. WACC is assumed and the equity bridge uses cover shares. The paired operating cases measure sensitivity. They establish neither current fair value nor an actual price response. Reconsider supervised integrated committee use only after independent reproduction and after the filing issue is resolved or appropriately limited. The completed filing review remains insufficient, even though the numerical locked experiment supports the paper-monitoring recommendation. Live capital requires a separate decision.
-
-Evidence and AI dispositions are in [the validation record](validation-and-ai-use.md). The [reviewed baseline](../outputs/reviewed-baseline.json) and [locked result](../outputs/locked-result.json) preserve the exact inputs and output. The decision snapshot is December 7; validation was updated December 8. A separate-machine Windows cold run on Michael’s computer succeeded in approximately 19 minutes on December 8 after Python setup troubleshooting. Ethan operated the computer; independent-operator reproduction and final student review are not yet documented.
+[Source and AI-use record](validation-and-ai-use.md) · [Reviewed baseline](../outputs/reviewed-baseline.json) · [Locked result](../outputs/locked-result.json) · [Forward comparison](../outputs/forward-policy-example.json)

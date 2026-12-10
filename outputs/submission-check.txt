@@ -1,0 +1,52 @@
+Development verification | December 10, 2026
+Operator: OpenAI Codex. Fresh extraction and fresh venv with access to installed packages.
+Dependency packages were preinstalled. This check does not certify a clean package download, browser rendering or a separate human operator.
+Setup: python -m venv --system-site-packages --without-pip audit-env
+OS: Linux-6.18.64-x86_64-with-glibc2.41 | Python: 3.12.16 | numpy: 2.3.5 | pandas: 2.2.3
+Tested code and data digest (sorted paths, NUL delimiters, raw contents):
+16f76602392f9b2dad07e2525ebac1641cc770c0313f4f2ad5dd11a0a1c7bf17
+Command: python -X utf8 -m unittest -v
+test_ai_absence_and_validated_routing (test_capstone.InterfaceTests.test_ai_absence_and_validated_routing) ... ok
+test_bad_corporate_output_withholds_loss (test_capstone.InterfaceTests.test_bad_corporate_output_withholds_loss) ... ok
+test_benchmark_hand_calculation_and_mandate (test_capstone.InterfaceTests.test_benchmark_hand_calculation_and_mandate) ... ok
+test_cross_component_failure_withholds_forward_decision_on_dashboard (test_capstone.InterfaceTests.test_cross_component_failure_withholds_forward_decision_on_dashboard) ... ok
+test_dashboard_exposes_only_an_accepted_receipt (test_capstone.InterfaceTests.test_dashboard_exposes_only_an_accepted_receipt) ... ok
+test_fabricated_quote_and_unsupported_funding_claim (test_capstone.InterfaceTests.test_fabricated_quote_and_unsupported_funding_claim) ... ok
+test_forward_fields_survive_recalculation_in_other_panels (test_capstone.InterfaceTests.test_forward_fields_survive_recalculation_in_other_panels) ... ok
+test_known_at_boundary (test_capstone.InterfaceTests.test_known_at_boundary) ... ok
+test_mandate_stop_overrides_sector_monitor (test_capstone.InterfaceTests.test_mandate_stop_overrides_sector_monitor) ... ok
+test_requires_cash_and_spending_citations (test_capstone.InterfaceTests.test_requires_cash_and_spending_citations) ... ok
+test_same_filing_two_presentations (test_capstone.InterfaceTests.test_same_filing_two_presentations) ... ok
+test_sector_confirmation_and_scope (test_capstone.InterfaceTests.test_sector_confirmation_and_scope) ... ok
+test_sector_snapshot_must_include_the_completed_month (test_capstone.InterfaceTests.test_sector_snapshot_must_include_the_completed_month) ... ok
+test_two_month_rule_and_zero_boundary (test_capstone.InterfaceTests.test_two_month_rule_and_zero_boundary) ... ok
+test_wrong_issuer_blocks_even_when_etfs_pass (test_capstone.InterfaceTests.test_wrong_issuer_blocks_even_when_etfs_pass) ... ok
+test_bad_inputs (test_forward_policy.ForwardPolicyTests.test_bad_inputs) ... ok
+test_constraints_and_independent_dot_product (test_forward_policy.ForwardPolicyTests.test_constraints_and_independent_dot_product) ... ok
+test_monotonic_buffer (test_forward_policy.ForwardPolicyTests.test_monotonic_buffer) ... ok
+test_no_feasible (test_forward_policy.ForwardPolicyTests.test_no_feasible) ... ok
+test_proxy_and_haircuts (test_forward_policy.ForwardPolicyTests.test_proxy_and_haircuts) ... ok
+test_stop_and_live_capital (test_forward_policy.ForwardPolicyTests.test_stop_and_live_capital) ... ok
+test_default_known_answer (test_risk_simulator.RiskSimulatorTests.test_default_known_answer) ... ok
+test_invalid_inputs_and_failed_gate (test_risk_simulator.RiskSimulatorTests.test_invalid_inputs_and_failed_gate) ... ok
+test_render_and_scope (test_risk_simulator.RiskSimulatorTests.test_render_and_scope) ... ok
+test_scaling_and_original_unchanged (test_risk_simulator.RiskSimulatorTests.test_scaling_and_original_unchanged) ... ok
+test_threshold_boundary_and_clear_warning (test_risk_simulator.RiskSimulatorTests.test_threshold_boundary_and_clear_warning) ... ok
+test_zero_and_total_loss (test_risk_simulator.RiskSimulatorTests.test_zero_and_total_loss) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.488s
+
+OK
+PASS: regenerated the reviewed baseline, default risk simulator and forward allocation comparison.
+PASS: ordinary offline evaluation reproduced both archived numerical cases. Original prediction and result preserved.
+PASS: initial minimum-volatility / maximum-Sharpe issuer impacts round to -$1.82 / -$2.28. Default alternative ETF impacts are -$200 / -$505.
+PASS: SEC holding arithmetic and published issuer-mismatch demonstration.
+PASS: sector capture cutoff and ETF stress threshold checked below, at and above the cutoff.
+HTTP 200: / => Current filing finding
+HTTP 200: /manual => Check the financing claim
+HTTP 200: /?risk_SOXX=-30 => −$730.00
+HTTP 200: /?fwd_buffer_pp=0 => RETAIN FOR PAPER COMPARISON
+HTTP 200: /?growth_shift_pp=2 => $67.29
+HTTP 200: /?fy28_capex_pct=10 => target comparison withheld
+PASS: six live HTTP routes/scenarios. No external API call or simulated user attestation.

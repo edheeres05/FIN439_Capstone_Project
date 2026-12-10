@@ -1,0 +1,150 @@
+{
+  "assumptions": {
+    "cash_pct": 4.37,
+    "bond_pct": 4.37,
+    "equity_cut_pp": 2.0,
+    "soxx_extra_cut_pp": 8.0,
+    "rate_band_pp": 1.0,
+    "buffer_pp": 0.25
+  },
+  "asset_returns": {
+    "Historical": {
+      "VOO": 0.12603999999999999,
+      "QQQ": 0.14435999999999996,
+      "SOXX": 0.29916,
+      "SCHD": 0.1131,
+      "BIL": 0.03674,
+      "BND": 0.0003799999999999984
+    },
+    "Forward central": {
+      "VOO": 0.10603999999999998,
+      "QQQ": 0.12435999999999996,
+      "SOXX": 0.19915999999999995,
+      "SCHD": 0.0931,
+      "BIL": 0.0437,
+      "BND": 0.0437
+    },
+    "Forward adverse rates": {
+      "VOO": 0.10603999999999998,
+      "QQQ": 0.12435999999999996,
+      "SOXX": 0.19915999999999995,
+      "SCHD": 0.0931,
+      "BIL": 0.0337,
+      "BND": 0.0337
+    }
+  },
+  "target": 0.06,
+  "required_buffer": 0.0025,
+  "risk_free": 0.0437,
+  "feasible_count": 1113,
+  "rows": [
+    {
+      "name": "Benchmark",
+      "weights": {
+        "VOO": 0.5,
+        "QQQ": 0.0,
+        "SOXX": 0.0,
+        "SCHD": 0.0,
+        "BIL": 0.1,
+        "BND": 0.4
+      },
+      "net_returns": {
+        "Historical": 0.06684599999999996,
+        "Forward central": 0.07486999999999999,
+        "Forward adverse rates": 0.06986999999999988
+      },
+      "volatility": 0.09580154772289273,
+      "turnover": 0.0,
+      "adverse_sharpe": 0.2731688644080882,
+      "margin_to_6pct": 0.009869999999999879,
+      "passes_buffered_mandate": true
+    },
+    {
+      "name": "Minimum volatility",
+      "weights": {
+        "VOO": 0.4,
+        "QQQ": 0.0,
+        "SOXX": 0.0,
+        "SCHD": 0.0,
+        "BIL": 0.35,
+        "BND": 0.25
+      },
+      "net_returns": {
+        "Historical": 0.06283831500000003,
+        "Forward central": 0.068101682,
+        "Forward adverse rates": 0.06210468199999997
+      },
+      "volatility": 0.07352489299434925,
+      "turnover": 0.25,
+      "adverse_sharpe": 0.25031905862704834,
+      "margin_to_6pct": 0.002104681999999969,
+      "passes_buffered_mandate": false
+    },
+    {
+      "name": "Maximum estimated Sharpe",
+      "weights": {
+        "VOO": 0.5,
+        "QQQ": 0.0,
+        "SOXX": 0.15,
+        "SCHD": 0.1,
+        "BIL": 0.1,
+        "BND": 0.15
+      },
+      "net_returns": {
+        "Historical": 0.12237353250000016,
+        "Forward central": 0.10257743549999998,
+        "Forward adverse rates": 0.10007868550000021
+      },
+      "volatility": 0.14182158105808004,
+      "turnover": 0.25,
+      "adverse_sharpe": 0.397532484685187,
+      "margin_to_6pct": 0.04007868550000021,
+      "passes_buffered_mandate": true
+    },
+    {
+      "name": "Buffered minimum volatility",
+      "weights": {
+        "VOO": 0.35,
+        "QQQ": 0.05,
+        "SOXX": 0.0,
+        "SCHD": 0.0,
+        "BIL": 0.3,
+        "BND": 0.3
+      },
+      "net_returns": {
+        "Historical": 0.06193676600000009,
+        "Forward central": 0.06901722400000021,
+        "Forward adverse rates": 0.06302022400000018
+      },
+      "volatility": 0.07775569984884098,
+      "turnover": 0.25,
+      "adverse_sharpe": 0.24847341143554974,
+      "margin_to_6pct": 0.0030202240000001823,
+      "passes_buffered_mandate": true
+    },
+    {
+      "name": "Buffered maximum adverse Sharpe",
+      "weights": {
+        "VOO": 0.5,
+        "QQQ": 0.0,
+        "SOXX": 0.15,
+        "SCHD": 0.1,
+        "BIL": 0.1,
+        "BND": 0.15
+      },
+      "net_returns": {
+        "Historical": 0.12237353250000016,
+        "Forward central": 0.10257743549999998,
+        "Forward adverse rates": 0.10007868550000021
+      },
+      "volatility": 0.14182158105808004,
+      "turnover": 0.25,
+      "adverse_sharpe": 0.397532484685187,
+      "margin_to_6pct": 0.04007868550000021,
+      "passes_buffered_mandate": true
+    }
+  ],
+  "action": "REVISE PAPER TARGETS: at least one historical target fails the forward buffer; compare the buffered candidates before new paper allocations.",
+  "live_allocation": 0,
+  "limitations": "BIL central uses frozen Nov 23 Treasury proxy (not fund yield); BND central is an illustrative equal-rate proxy (not observed BND yield); rate band and equity cuts are assumptions; covariance remains historical. No duration shock or forecast, no trade, no change to original locked analysis."
+}

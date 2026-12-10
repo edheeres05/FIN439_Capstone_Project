@@ -1,0 +1,250 @@
+{
+  "source": "outputs/locked-result.json before; frozen December 7 research snapshot",
+  "prediction_commit": "4740a6ac30ca879c244adc748d4a7ed3d8f620f6",
+  "default": {
+    "nav_usd": 10000.0,
+    "review_threshold_pct": 5.0,
+    "review_threshold_usd": 500.0,
+    "hypothetical_etf_returns_pct": {
+      "VOO": -5.0,
+      "QQQ": -10.0,
+      "SOXX": -15.0,
+      "SCHD": -3.0,
+      "BIL": 0.0,
+      "BND": 0.0
+    },
+    "decision_date": "2026-12-07",
+    "system_use": "DEFER committee use of the integrated report.",
+    "observed_sector_warning": true,
+    "rows": [
+      {
+        "name": "Benchmark",
+        "oracle_exposure_usd": 17.993580210319127,
+        "oracle_impact_pct": -0.022760653765579574,
+        "oracle_impact_usd": -2.2760653765579573,
+        "etf_stress_pct": -2.5,
+        "etf_stress_usd": -250.0,
+        "etf_contributions_pct": {
+          "VOO": -2.5,
+          "QQQ": -0.0,
+          "SOXX": -0.0,
+          "SCHD": -0.0,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.17993580210319127,
+        "oracle_drop_needed_pct": 2778.7688395289747,
+        "issuer_threshold_met": false,
+        "etf_threshold_met": false,
+        "paper_review": "REVIEW: observed two-monitor warning"
+      },
+      {
+        "name": "Minimum volatility",
+        "oracle_exposure_usd": 14.394864168255301,
+        "oracle_impact_pct": -0.01820852301246366,
+        "oracle_impact_usd": -1.8208523012463658,
+        "etf_stress_pct": -2.0,
+        "etf_stress_usd": -200.0,
+        "etf_contributions_pct": {
+          "VOO": -2.0,
+          "QQQ": -0.0,
+          "SOXX": -0.0,
+          "SCHD": -0.0,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.143948641682553,
+        "oracle_drop_needed_pct": 3473.4610494112185,
+        "issuer_threshold_met": false,
+        "etf_threshold_met": false,
+        "paper_review": "REVIEW: observed two-monitor warning"
+      },
+      {
+        "name": "Maximum estimated Sharpe",
+        "oracle_exposure_usd": 17.993580210319127,
+        "oracle_impact_pct": -0.022760653765579574,
+        "oracle_impact_usd": -2.2760653765579573,
+        "etf_stress_pct": -5.05,
+        "etf_stress_usd": -505.0,
+        "etf_contributions_pct": {
+          "VOO": -2.5,
+          "QQQ": -0.0,
+          "SOXX": -2.25,
+          "SCHD": -0.30000000000000004,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.17993580210319127,
+        "oracle_drop_needed_pct": 2778.7688395289747,
+        "issuer_threshold_met": false,
+        "etf_threshold_met": true,
+        "paper_review": "REVIEW: ETF stress loss threshold met; observed two-monitor warning"
+      }
+    ],
+    "status": "available"
+  },
+  "tighter_threshold": {
+    "nav_usd": 10000.0,
+    "review_threshold_pct": 0.02,
+    "review_threshold_usd": 2.0,
+    "hypothetical_etf_returns_pct": {
+      "VOO": -5.0,
+      "QQQ": -10.0,
+      "SOXX": -15.0,
+      "SCHD": -3.0,
+      "BIL": 0.0,
+      "BND": 0.0
+    },
+    "decision_date": "2026-12-07",
+    "system_use": "DEFER committee use of the integrated report.",
+    "observed_sector_warning": true,
+    "rows": [
+      {
+        "name": "Benchmark",
+        "oracle_exposure_usd": 17.993580210319127,
+        "oracle_impact_pct": -0.022760653765579574,
+        "oracle_impact_usd": -2.2760653765579573,
+        "etf_stress_pct": -2.5,
+        "etf_stress_usd": -250.0,
+        "etf_contributions_pct": {
+          "VOO": -2.5,
+          "QQQ": -0.0,
+          "SOXX": -0.0,
+          "SCHD": -0.0,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.17993580210319127,
+        "oracle_drop_needed_pct": 11.115075358115899,
+        "issuer_threshold_met": true,
+        "etf_threshold_met": true,
+        "paper_review": "REVIEW: issuer loss threshold met; ETF stress loss threshold met; observed two-monitor warning"
+      },
+      {
+        "name": "Minimum volatility",
+        "oracle_exposure_usd": 14.394864168255301,
+        "oracle_impact_pct": -0.01820852301246366,
+        "oracle_impact_usd": -1.8208523012463658,
+        "etf_stress_pct": -2.0,
+        "etf_stress_usd": -200.0,
+        "etf_contributions_pct": {
+          "VOO": -2.0,
+          "QQQ": -0.0,
+          "SOXX": -0.0,
+          "SCHD": -0.0,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.143948641682553,
+        "oracle_drop_needed_pct": 13.893844197644873,
+        "issuer_threshold_met": false,
+        "etf_threshold_met": true,
+        "paper_review": "REVIEW: ETF stress loss threshold met; observed two-monitor warning"
+      },
+      {
+        "name": "Maximum estimated Sharpe",
+        "oracle_exposure_usd": 17.993580210319127,
+        "oracle_impact_pct": -0.022760653765579574,
+        "oracle_impact_usd": -2.2760653765579573,
+        "etf_stress_pct": -5.05,
+        "etf_stress_usd": -505.0,
+        "etf_contributions_pct": {
+          "VOO": -2.5,
+          "QQQ": -0.0,
+          "SOXX": -2.25,
+          "SCHD": -0.30000000000000004,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.17993580210319127,
+        "oracle_drop_needed_pct": 11.115075358115899,
+        "issuer_threshold_met": true,
+        "etf_threshold_met": true,
+        "paper_review": "REVIEW: issuer loss threshold met; ETF stress loss threshold met; observed two-monitor warning"
+      }
+    ],
+    "status": "available"
+  },
+  "double_account": {
+    "nav_usd": 20000.0,
+    "review_threshold_pct": 5.0,
+    "review_threshold_usd": 1000.0,
+    "hypothetical_etf_returns_pct": {
+      "VOO": -5.0,
+      "QQQ": -10.0,
+      "SOXX": -15.0,
+      "SCHD": -3.0,
+      "BIL": 0.0,
+      "BND": 0.0
+    },
+    "decision_date": "2026-12-07",
+    "system_use": "DEFER committee use of the integrated report.",
+    "observed_sector_warning": true,
+    "rows": [
+      {
+        "name": "Benchmark",
+        "oracle_exposure_usd": 35.987160420638254,
+        "oracle_impact_pct": -0.022760653765579574,
+        "oracle_impact_usd": -4.5521307531159145,
+        "etf_stress_pct": -2.5,
+        "etf_stress_usd": -500.0,
+        "etf_contributions_pct": {
+          "VOO": -2.5,
+          "QQQ": -0.0,
+          "SOXX": -0.0,
+          "SCHD": -0.0,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.17993580210319127,
+        "oracle_drop_needed_pct": 2778.7688395289747,
+        "issuer_threshold_met": false,
+        "etf_threshold_met": false,
+        "paper_review": "REVIEW: observed two-monitor warning"
+      },
+      {
+        "name": "Minimum volatility",
+        "oracle_exposure_usd": 28.789728336510603,
+        "oracle_impact_pct": -0.01820852301246366,
+        "oracle_impact_usd": -3.6417046024927315,
+        "etf_stress_pct": -2.0,
+        "etf_stress_usd": -400.0,
+        "etf_contributions_pct": {
+          "VOO": -2.0,
+          "QQQ": -0.0,
+          "SOXX": -0.0,
+          "SCHD": -0.0,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.143948641682553,
+        "oracle_drop_needed_pct": 3473.4610494112185,
+        "issuer_threshold_met": false,
+        "etf_threshold_met": false,
+        "paper_review": "REVIEW: observed two-monitor warning"
+      },
+      {
+        "name": "Maximum estimated Sharpe",
+        "oracle_exposure_usd": 35.987160420638254,
+        "oracle_impact_pct": -0.022760653765579574,
+        "oracle_impact_usd": -4.5521307531159145,
+        "etf_stress_pct": -5.05,
+        "etf_stress_usd": -1010.0,
+        "etf_contributions_pct": {
+          "VOO": -2.5,
+          "QQQ": -0.0,
+          "SOXX": -2.25,
+          "SCHD": -0.30000000000000004,
+          "BIL": 0.0,
+          "BND": 0.0
+        },
+        "max_oracle_only_loss_pct": 0.17993580210319127,
+        "oracle_drop_needed_pct": 2778.7688395289747,
+        "issuer_threshold_met": false,
+        "etf_threshold_met": true,
+        "paper_review": "REVIEW: ETF stress loss threshold met; observed two-monitor warning"
+      }
+    ],
+    "status": "available"
+  }
+}
