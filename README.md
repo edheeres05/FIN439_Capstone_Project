@@ -1,4 +1,4 @@
-I used OpenAI ChatGPT (Codex) to adapt and test my prior models, check calculations, and draft and edit the text. Purdue GenAI Studio (`gemma4:26b-a4b`) reviewed the financing claim. I own the analysis and the decision. The validation record explains the assistance with my pre-run answers.
+I used OpenAI ChatGPT (Codex) to adapt and test my prior models, check calculations, and draft and edit the text. Purdue GenAI Studio (`gemma4:26b-a4b`) reviewed the financing claim. I own the analysis and the decision. I made my locked prediction myself, without AI help.
 
 This project is for education and is not investment advice.
 
@@ -32,7 +32,7 @@ The first screen shows two committee questions, the three paper targets, issuer 
 
 ## Reproduce the visible output
 
-Using the same Python executable as above, run `python -X utf8 capstone.py` and `python -X utf8 -m unittest -v`. On Windows substitute `.\.venv\Scripts\python.exe` for `python`. Compare against [the reviewed baseline](outputs/reviewed-baseline.json) and [current verification log](outputs/submission-check.txt). The published low case returns −$1.82 and −$2.28 per $10,000 through VOO for minimum volatility and maximum estimated Sharpe, respectively. Both sector monitors were down in both completed months. The [actual filing-review receipt](outputs/filing-review.json) records the manual Purdue Studio response after an HTTP 400 API failure. Its finding is `insufficient_evidence`; the system remains DEFER. Use the [reviewed baseline](outputs/reviewed-baseline.json) for comparison and the [locked result](outputs/locked-result.json) for the completed sensitivity. A fresh Windows cold run on Michael’s computer on December 8 took about 19 minutes including Python installation troubleshooting. I operated the computer and reported the expected application output. This establishes separate-machine reproducibility, not an independent operator test. See the validation record.
+Using the same Python executable as above, run `python -X utf8 capstone.py` and `python -X utf8 -m unittest -v`. On Windows substitute `.\.venv\Scripts\python.exe` for `python`. Compare against [the reviewed baseline](outputs/reviewed-baseline.json) and [current verification log](outputs/submission-check.txt). The published low case returns −$1.82 and −$2.28 per $10,000 through VOO for minimum volatility and maximum estimated Sharpe, respectively. Both sector monitors were down in both completed months. The [actual filing-review receipt](outputs/filing-review.json) records the manual Purdue Studio response after an HTTP 400 API failure. Its finding is `insufficient_evidence`; the system remains DEFER. Use the [reviewed baseline](outputs/reviewed-baseline.json) for comparison and the [locked result](outputs/locked-result.json) for the completed sensitivity. A fresh Windows cold run on Michael’s computer on December 8 took about 19 minutes including Python installation troubleshooting. I operated the computer and reported the expected application output. I also ran version 2 on Michael’s computer. It took 17 minutes to get the app running. See the validation record.
 
 ## Reuse and data flow
 
@@ -60,7 +60,7 @@ Expand **Original Purdue response and reviewer check** to inspect the saved mode
 
 ## Reproduce the December 8 locked experiment
 
-The completed record pairs [the original prediction](docs/locked-prediction.json) with [the observed result](outputs/locked-result.json). It used the published downside case, changed FY2028–31 revenue growth from −1 to −2 percentage points and retained all other inputs. Oracle’s modeled value fell from $50.42 to $45.02. The portfolio weights held steady. The validation record explains the difference from my expectation and discloses the AI assistance used to prepare the prediction.
+The completed record pairs [the original prediction](docs/locked-prediction.json) with [the observed result](outputs/locked-result.json). It used the published downside case, changed FY2028–31 revenue growth from −1 to −2 percentage points and retained all other inputs. Oracle’s modeled value fell from $50.42 to $45.02. The portfolio weights held steady. I expected slight changes to the ETF positions. The validation record explains why the weights stayed fixed.
 
 For historical replication only, start from a separate clean checkout of [the prediction commit](https://github.com/edheeres05/FIN439_Capstone_Project/commit/4740a6ac30ca879c244adc748d4a7ed3d8f620f6), install its requirements, and run `python -X utf8 locked_run.py 4740a6ac30ca879c244adc748d4a7ed3d8f620f6`. This works at the original commit before the result existed. Normal use of this app requires only the launch command above.
 

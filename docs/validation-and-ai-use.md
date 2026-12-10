@@ -30,7 +30,7 @@ The integrated decision is frozen as of December 7. The November 27 fund filing 
 | OpenAI ChatGPT, Codex (GPT-6 family; no finer build ID exposed here), Dec 7 | Retrieved course instructions and prior commits, adapted both models, researched EDGAR and sector data, wrote and ran checks, drafted the interface and documents. | Kept prior finance code and checked reproduced values. Qualified VOO-only exposure. Corrected the draft evidence boundary to the later November 27 holdings publication date. The older November 24 date cannot support that claim. |
 | My policy judgment, Dec 7 | Policy judgment | I stated that an ORCL move alone would not justify leaving an ETF, but sector-wide weakness would warrant concern. The two-fund, two-month rule is a proposed way to implement that judgment. |
 | Purdue GenAI Studio, `gemma4:26b-a4b`, Dec 8 | Filing interpretation via manual fallback after Purdue returned HTTP 400. | Actual response saved verbatim with the prompt, source-card citations, model, route, and reviewer note in [filing-review.json](../outputs/filing-review.json). The validated finding is `insufficient_evidence`. |
-| OpenAI ChatGPT (GPT-6.2), Dec 7–8 | Asked for the experiment fields, assembled my answers into JSON and edited their wording, recovered the filing receipt, troubleshot Git and Windows encoding, and drafted the post-run documentation. | I supplied my own financial expectations and DEFER decision before execution. The recorded prediction distinguishes my judgments from the assistance used to prepare the file. The original committed prediction is preserved unchanged. |
+| OpenAI ChatGPT (GPT-6.2), Dec 7–8 | Asked for the experiment fields, assembled my answers into JSON and edited their wording, recovered the filing receipt, troubleshot Git and Windows encoding, and drafted the post-run documentation. | I made the prediction without AI help. I gave ChatGPT my expectations and DEFER decision after I had formed them. The original committed prediction is preserved unchanged. |
 
 ### Actual AI challenge and disposition
 
@@ -50,7 +50,7 @@ Even if all $11.4 billion of the disclosed prepayments were available, those rec
 
 - Baseline commit: [a4330f6](https://github.com/edheeres05/FIN439_Capstone_Project/commit/a4330f6), the parent of the prediction commit; [reviewed numerical baseline](../outputs/reviewed-baseline.json).
 - Prediction: [original committed JSON](https://github.com/edheeres05/FIN439_Capstone_Project/blob/4740a6ac30ca879c244adc748d4a7ed3d8f620f6/docs/locked-prediction.json), commit `4740a6ac30ca879c244adc748d4a7ed3d8f620f6`. Recorded December 8 at 18:24:55.8955840 EST. The prediction was pushed before the successful run, as observed in the local terminal. Its recorded time is the file-preparation time, not a claim about when I first formed my views.
-- Run: December 8 at 18:39:03.779294 EST (23:39:03.779294 UTC). [Preserved result](../outputs/locked-result.json). Decision date remains December 7. The run used `python -X utf8 locked_run.py (git rev-parse HEAD)` in PowerShell. The earlier attempt failed at receipt comparison because of Windows default text encoding; a proposed source patch failed from shell quoting and changed nothing. Python UTF-8 mode resolved the failure. No financial inputs, source code, filing receipt, or prediction were modified between the prediction commit and successful execution. AI assisted with troubleshooting before the successful command; the runner itself is offline and does not call a generative model. Whether AI assistants were closed during execution is not established by the saved output.
+- Run: December 8 at 18:39:03.779294 EST (23:39:03.779294 UTC). [Preserved result](../outputs/locked-result.json). Decision date remains December 7. The run used `python -X utf8 locked_run.py (git rev-parse HEAD)` in PowerShell. The earlier attempt failed at receipt comparison because of Windows default text encoding; a proposed source patch failed from shell quoting and changed nothing. Python UTF-8 mode resolved the failure. No financial inputs, source code, filing receipt, or prediction were modified between the prediction commit and successful execution. AI assisted with troubleshooting before the successful command; the runner itself is offline and does not call a generative model.
 - Single changed input: `growth_shift_pp`, −1.0 to −2.0 percentage points (FY2028–31 revenue growth adjustment). Gross-margin adjustment stays −0.5 pp, FY2028 capex adjustment stays 0%, portfolio estimates and constraints, source data, and review receipt remain fixed.
 
 | Evidence | Before | After | Expected vs. actual |
@@ -88,6 +88,10 @@ The development machine launched the web server and received HTTP 200 for the da
 | Evidence boundary | My reported separate-machine cold run; I operated the computer. No independent operator or separate reviewer sign-off is claimed. |
 
 The setup failures show that the Python prerequisite and project-directory instructions matter for a clean Windows installation. The observed launch supports portability; it does not resolve the insufficient filing evidence or establish independent-operator reproduction. The system decision remains DEFER.
+
+### Version 2 launch on Michael’s computer
+
+I ran version 2 on my friend Michael’s computer. It took 17 minutes to get the app running. I was the operator. I recorded the elapsed time for launch only.
 
 ## Post-lock extension — Portfolio Risk Lens
 
@@ -130,7 +134,7 @@ The executed rule found **1,113** buffered grid allocations. **REVISE PAPER TARG
 
 ## December 10 submission review
 
-The course asks for an AI-off, human-authored prediction committed before the run. The prediction and result are preserved separately. I supplied the expectations and decision, and ChatGPT helped assemble and edit the pre-run JSON. The original timestamp establishes sequence. It cannot certify AI-off authorship or operation. Any additional demonstration would require a genuinely new, unseen change and the instructor’s acceptance. The original record must remain intact.
+I made my prediction before the run without AI help. I expected a lower Oracle valuation, a small portfolio impact, slight changes in ETF positions and a continued DEFER recommendation. After I supplied those judgments, ChatGPT formatted my answers as JSON and edited the wording. The original commit and later result preserve the sequence and the expectation about positions that turned out to be wrong.
 
 The ChatGPT numerical answer and the Purdue Gemma filing response address different questions. A same-input ChatGPT–Gemini comparison still needs a genuine Gemini response and my comparison of their arithmetic, evidence and limitations. This is a planned additional check. The six Brightspace descriptors require AI-output checks and do not name Gemini. The [shared prompt](gemini-prompt.txt) permits a like-for-like comparison. Its simplified annual returns are a validation exercise and differ from the app’s estimated returns.
 

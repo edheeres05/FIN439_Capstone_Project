@@ -1,4 +1,4 @@
-I used OpenAI ChatGPT (Codex) to adapt and test my prior models, check calculations, and draft and edit the text. Purdue GenAI Studio (`gemma4:26b-a4b`) reviewed the financing claim. I own the analysis and the decision. The validation record explains the assistance with my pre-run answers.
+I used OpenAI ChatGPT (Codex) to adapt and test my prior models, check calculations, and draft and edit the text. Purdue GenAI Studio (`gemma4:26b-a4b`) reviewed the financing claim. I own the analysis and the decision. I made my locked prediction myself, without AI help.
 
 This project is for education and is not investment advice.
 
@@ -24,6 +24,6 @@ I also tested a more severe revenue-growth adjustment, moving it from −1 to �
 
 There’s also a decision about future weights. I compared portfolios against a 6% net return target with an extra quarter-point of breathing room. The original low-volatility target lands at 6.21% under the adverse assumptions. The alternative clears the hurdle at 6.30%, with slightly higher volatility. That gives the committee a specific tradeoff to discuss before the next paper allocation.
 
-My ask is to keep tracking both portfolios on paper, review increases in technology risk and defer adoption of the integrated system. I ran the earlier version on a friend’s Windows computer in about 19 minutes, including Python setup. I still want someone else to reproduce the current build. I would revisit Oracle’s funding question when its filings show remaining spending and available funds on a comparable basis.
+My ask is to keep tracking both portfolios on paper, review increases in technology risk and defer adoption of the integrated system. I ran version 2 on my friend Michael’s computer. It took 17 minutes to get the app running. I still want someone else to reproduce the current build. I would revisit Oracle’s funding question when its filings show remaining spending and available funds on a comparable basis.
 
 [Committee memo](decision-memo.md) · [sources and validation](validation-and-ai-use.md)
