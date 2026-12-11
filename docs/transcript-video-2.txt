@@ -1,0 +1,37 @@
+Portfolio Risk Lens — Video 2: Technical overview
+Duration of supplied recording: 9:21
+Transcript from supplied captions, with terminology and punctuation cleaned. Bracketed editorial notes identify material numerical discrepancies rather than claiming an audio-verified correction.
+
+[00:00] Hi, my name is Ethan Heeres and this is the technical overview of my FIN 439 capstone, Portfolio Risk Lens application. I use ChatGPT for development, documentation and testing, Purdue GenAI Studio for financial disclosure analysis, and Gemini for numerical validation. My financial decisions and locked prediction were made independently. This application is for educational purposes and is not investment advice.
+
+[00:32] The application integrates my Oracle valuation model from Project 1 with my ETF portfolio optimization model from Project 2. The capstone.py file connects these components, validates financial inputs, calculates portfolio exposure to Oracle, and incorporates sector performance and AI-generated filing analysis. Python performs the financial calculations independently of generative AI, ensuring reproducible results.
+
+[01:10] The corporate component uses a discounted free cash flow model. Oracle's base modeled value is $57.72 per share. Reducing annual revenue growth by one percentage point and gross margin by half a percentage point decreases the valuation to $50.42, a decline of 12.65%. Terminal value represents approximately 95.8% of base enterprise value, making the valuation highly sensitive to long-term assumptions. Therefore, the decline is treated as a hypothetical price shock rather than an actual stock-price prediction.
+
+[01:50] The investment component evaluates six ETFs using five percentage point allocation increments. 52,130 possible allocations [caption reads 52,130; the actual grid contains 53,130], 1,082 satisfy the original portfolio constraints. The mandate requires a minimum estimated annual net return of 6%, at least 5% in BIL, maximum volatility 15%, and maximum one-way turnover of 25%. The application compares benchmark, minimum-volatility, maximum-Sharpe portfolios under these constraints.
+
+[02:29] Oracle represents approximately 0.36% of VOO. The maximum-Sharpe portfolio allocates 50% to VOO, resulting in $17.99 of measured Oracle exposure per $10,000 invested. Multiplying this exposure by the hypothetical Oracle decline produces a loss of $2.28 compared with $1.82 for the minimum-volatility portfolio. The application also verifies the holding's identity, units, reported weight, and availability date. The holdings were measured on September 30th, but were not publicly filed until November 27th. Using them before that day would introduce look-ahead bias. This calculation only measures Oracle common-equity exposure through VOO, excluding other holdings and indirect effects.
+
+[03:27] The application monitors XLK and RSPT, representing market-cap-weighted and equal-weighted technology sector performance. Both experienced negative returns in October and November, triggering my sector review rule. My reasoning is that weakness of one company does not necessarily justify selling a diversified ETF, while broader sector weakness warrants further review.
+
+[03:58] The simulator allows users to adjust portfolio value, review thresholds, and hypothetical ETF returns. Under the default ETF stress scenario, the minimum-volatility portfolio loses $200, while the maximum-Sharpe portfolio loses $505, exceeding the $500 review threshold.
+
+[04:25] Increasing the hypothetical SOXX decline to 30% increases the maximum-Sharpe portfolio's loss to $730 because of its 15% SOXX allocation. Oracle-specific and broader ETF scenarios are calculated separately to avoid double-counting.
+
+[04:49] Because historical returns may not represent future performance, this component introduces adjustable equity, cash, and bond return assumptions. The application reoptimizes portfolios using an additional AI-proposed return buffer of 0.25 percentage points. The original minimum-volatility portfolio produces an adverse estimated return of 6.21% with volatility of 7.35%. The buffered alternative produces 6.3% with volatility of 7.78%. I prefer the original portfolio because the additional 0.09 percentage points of return do not justify the additional 0.43 percentage points of volatility, particularly because it exceeds my original 6% target.
+
+[05:38] The AI component evaluates whether Oracle has already collected sufficient unrestricted cash to cover its remaining fiscal 2027 capital expenditures. The validation function checks the response structure, verifies citations against the source cards, and requires both customer prepayment and capital expenditure evidence. Unsupported funding claims and fabricated citations are rejected.
+
+[06:11] The original API request returned an HTTP 400 error, so I used the documented manual procedure. Purdue GenAI Studio concluded that there was insufficient evidence to establish full pre-funding. The finding contributes to the system's DEFER recommendation.
+
+[06:33] To test the integration, Oracle's issuer identifier was deliberately replaced with Microsoft's. The ETF optimizer still returned 1,082 feasible allocations, but the integrated system detected the issuer mismatch, withheld the portfolio stress results, and returned DEFER. This demonstrates that the system validates compatibility between components rather than simply trusting their individual outputs.
+
+[07:06] I independently predicted that reducing Oracle's revenue growth adjustment would decrease its valuation, slightly change portfolio positions, and leave the committee recommendation unchanged.
+
+[07:23] As you can see, changing the revenue growth shift from -1 back to -2.
+
+[07:40] Oracle's modeled valuation decreased from $50.40 [caption reads $50.40; the locked result is $50.42] to $45.02, and the maximum-Sharpe portfolio's modeled Oracle loss increased from $2.28 to $3.96. However, portfolio weights remain unchanged contrary to part of my prediction. This occurred because Oracle's shock is applied after portfolio optimization. It changes the measured portfolio loss rather than inputs used to determine allocations.
+
+[08:16] The application passed 27 automated tests and six dashboard checks covering financial calculations, data validation, integration failures, and AI response validation. ChatGPT and Gemini also agreed on all 12 selected numerical validation checks. My friend Michael independently followed the README and successfully launched version 2 in 17 minutes. These checks support the system's reproducibility but do not guarantee the accuracy of future financial assumptions.
+
+[08:52] The application integrates corporate valuation, portfolio optimization, scenario analysis, sector monitoring, and generative AI. My recommendation is to continue monitoring existing paper portfolios, review broader technology weaknesses before increasing exposure, and defer adoption of the system for allocation decisions. The system's primary strengths are reproducible calculations, validated inputs, and explicit safeguards against unsupported financial conclusions. Thank you.
