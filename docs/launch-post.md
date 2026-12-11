@@ -1,4 +1,4 @@
-I used OpenAI ChatGPT (Codex) to adapt and test my prior models, check calculations, and draft and edit the text. Purdue GenAI Studio (`gemma4:26b-a4b`) reviewed the financing claim. I own the analysis and the decision. I made my locked prediction myself, without AI help.
+I used OpenAI ChatGPT (Codex) to adapt and test my prior models, check calculations, and draft and edit the text. Purdue GenAI Studio (`gemma4:26b-a4b`) reviewed the financing claim. I used Gemini to cross-check numerical validation fixtures. I own the analysis and the decision. I made my locked prediction myself, without AI help.
 
 This project is for education and is not investment advice.
 
@@ -22,8 +22,8 @@ I asked Purdue GenAI Studio whether Oracle had already collected enough unrestri
 
 I also tested a more severe revenue-growth adjustment, moving it from −1 to −2 percentage points while holding other inputs fixed. Oracle's downside value fell to $45.02. The estimated losses through VOO increased to $3.17 and $3.96 per $10,000 for the two portfolios. My prediction that the portfolio impact would remain small was supported, but the ETF weights did not change as I had expected. The stress measures exposure, not a new allocation.
 
-There’s also a decision about future weights. I compared portfolios against a 6% net return target with an extra quarter-point of breathing room. The original low-volatility target lands at 6.21% under the adverse assumptions. The alternative clears the hurdle at 6.30%, with slightly higher volatility. That gives the committee a specific tradeoff to discuss before the next paper allocation.
+There’s also a decision about future weights. I compared portfolios against a 6% net return target with an extra quarter-point of breathing room. The original low-volatility target lands at 6.21% under the adverse assumptions. The alternative clears the hurdle at 6.30%, with slightly higher volatility. I would retain the original low-volatility portfolio. Both options are close, but gaining 0.09 percentage points of estimated return is not worth the 0.43-point increase in estimated volatility to me. The original still clears my 6% mandate. The additional buffer was proposed by AI, not required by my original policy.
 
-My ask is to keep tracking both portfolios on paper, review increases in technology risk and defer adoption of the integrated system. I ran version 2 on my friend Michael’s computer. It took 17 minutes to get the app running. I still want someone else to reproduce the current build. I would revisit Oracle’s funding question when its filings show remaining spending and available funds on a comparable basis.
+My ask is to keep tracking both portfolios on paper, review increases in technology risk and defer adoption of the integrated system. My friend Michael followed the README and independently launched version 2 in 17 minutes. I still want someone else to reproduce the final revision. I would revisit Oracle’s funding question when its filings show remaining spending and available funds on a comparable basis.
 
 [Committee memo](decision-memo.md) · [sources and validation](validation-and-ai-use.md)
